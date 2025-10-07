@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "judul": "Belajar Python Dasar",
+        "deskripsi": "Mempelajari tipe data, list, dan dictionary di Python.",
+        "status": "Belum selesai",
+        "estimasi": 60
+    },
+    {
+        "id": 2,
+        "judul": "Membaca Dokumentasi JSON",
+        "deskripsi": "Pelajari cara menggunakan modul json untuk membaca dan menulis file.",
+        "status": "Belum selesai",
+        "estimasi": 30
+    },
+    {
+        "id": 3,
+        "judul": "Mengerjakan mini project CLI",
+        "deskripsi": "Membuat aplikasi To-Do List berbasis CLI sederhana.",
+        "status": "Belum selesai",
+        "estimasi": 90
+    },
+    {
+        "id": 4,
+        "judul": "rakha",
+        "deskripsi": "gafa",
+        "status": "Belum selesai",
+        "estimasi": 43
+    }
+]
